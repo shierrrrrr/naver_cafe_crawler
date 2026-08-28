@@ -1,0 +1,15 @@
+# Sensitive / runtime data (cookies + crawled databases)
+data/
+
+# ChromeDriver binary (platform/version specific)
+driver/
+
+# Python
+__pycache__/
+*.pyc
+
+# Local tooling
+.workbuddy/
+
+# OS
+.DS_Store
